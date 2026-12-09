@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect width="480" height="280" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Title Banner -->
+  <rect x="16" y="14" width="448" height="32" rx="6" fill="#1e3a5f"/>
+  <text x="240" y="35" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff" letter-spacing="0.3">Human–Robot Collaboration Benchmark (4DVLab)</text>
+
+  <!-- Left Column: Real-to-Sim Capture -->
+  <rect x="18" y="58" width="134" height="148" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="85" y="78" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">Real-to-Sim Sync</text>
+  <line x1="30" y1="86" x2="140" y2="86" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="28" y="96" width="114" height="28" rx="4" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="85" y="114" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d4ed8">Franka Arm Logs</text>
+  <rect x="28" y="132" width="114" height="28" rx="4" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="85" y="150" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d4ed8">2x Wearable Views</text>
+  <text x="85" y="180" text-anchor="middle" font-size="9.5" fill="#475569">QR Timecode +</text>
+  <text x="85" y="194" text-anchor="middle" font-size="9.5" fill="#475569">Audio Chirp Alignment</text>
+
+  <!-- Arrow 1 -->
+  <path d="M156 132 L172 132" stroke="#475569" stroke-width="2" fill="none"/>
+  <polygon points="172,127 180,132 172,137" fill="#475569"/>
+
+  <!-- Middle Column: 6 Task Categories & Policies -->
+  <rect x="182" y="58" width="134" height="148" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="249" y="78" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">6 Task Categories</text>
+  <line x1="194" y1="86" x2="304" y2="86" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="249" y="104" text-anchor="middle" font-size="10" fill="#334155">2-Way Handovers</text>
+  <text x="249" y="119" text-anchor="middle" font-size="10" fill="#334155">Joint Carrying</text>
+  <text x="249" y="134" text-anchor="middle" font-size="10" fill="#334155">Interrupted Work</text>
+  <rect x="193" y="146" width="112" height="48" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="249" y="163" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">Evaluated Policies</text>
+  <text x="249" y="179" text-anchor="middle" font-size="9.5" fill="#334155">VLA · WAM · LLM</text>
+
+  <!-- Arrow 2 -->
+  <path d="M320 132 L336 132" stroke="#475569" stroke-width="2" fill="none"/>
+  <polygon points="336,127 344,132 336,137" fill="#475569"/>
+
+  <!-- Right Column: MuJoCo Safety Stress Test -->
+  <rect x="346" y="58" width="116" height="148" rx="7" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+  <text x="404" y="78" text-anchor="middle" font-size="11" font-weight="700" fill="#9a3412">MuJoCo Audit</text>
+  <line x1="356" y1="86" x2="452" y2="86" stroke="#fed7aa" stroke-width="1"/>
+  <text x="404" y="106" text-anchor="middle" font-size="10" font-weight="600" fill="#c2410c">Receiver</text>
+  <text x="404" y="120" text-anchor="middle" font-size="10" font-weight="600" fill="#c2410c">Withdraws</text>
+  <rect x="356" y="132" width="96" height="58" rx="5" fill="#ffffff" stroke="#fb923c"/>
+  <text x="404" y="150" text-anchor="middle" font-size="9.5" font-weight="700" fill="#9a3412">Flags Premature</text>
+  <text x="404" y="164" text-anchor="middle" font-size="9.5" font-weight="700" fill="#9a3412">Gripper Release</text>
+  <text x="404" y="180" text-anchor="middle" font-size="8.8" fill="#64748b">Before Load Transfer</text>
+
+  <!-- Bottom Summary Bar -->
+  <rect x="18" y="218" width="444" height="46" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="240" y="237" text-anchor="middle" font-size="11" font-weight="600" fill="#1e293b">Key Trade-off Under Partner Hesitation &amp; Mid-Handover Withdrawal</text>
+  <text x="240" y="254" text-anchor="middle" font-size="10" fill="#475569">LLM Planners: high latency (&gt;1s load shift)   |   Open-Loop VLAs &amp; WAMs: premature scheduled release</text>
+</svg>

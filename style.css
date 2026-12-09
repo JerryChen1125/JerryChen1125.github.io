@@ -1,0 +1,501 @@
+/* Clean, responsive academic homepage stylesheet (CS / Robotics standard) */
+:root {
+  --bg: #ffffff;
+  --surface: #f8fafc;
+  --text: #111827;
+  --text-secondary: #374151;
+  --muted: #6b7280;
+  --accent: #1a4b8c;
+  --accent-hover: #0f2f5c;
+  --accent-soft: #eff6ff;
+  --border: #e5e7eb;
+  --badge-bg: #f1f5f9;
+  --badge-text: #334155;
+  --max-width: 880px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+a:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 44px 24px 64px;
+}
+
+/* Top Navigation */
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 18px;
+  margin-bottom: 34px;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-brand {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+.nav-brand:hover {
+  text-decoration: none;
+  color: var(--accent);
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 0.92rem;
+}
+
+.nav-links a {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* Profile Header */
+.hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 36px;
+  margin-bottom: 38px;
+}
+
+.hero-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero h1 {
+  margin: 0 0 6px;
+  font-size: 2.15rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.hero-subtitle {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.hero p {
+  margin: 0 0 12px;
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+}
+
+.contact-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.contact-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 13px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.contact-pill:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.contact-pill svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+/* Portrait Photo */
+.profile-photo {
+  flex: 0 0 168px;
+}
+
+.profile-photo img {
+  width: 168px;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+  background-color: #ffffff;
+  display: block;
+}
+
+/* Sections */
+section {
+  margin-top: 38px;
+}
+
+.section-title {
+  margin: 0 0 18px;
+  padding-bottom: 7px;
+  font-size: 1.28rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+}
+
+/* News List */
+.news-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.news-list li {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 8px;
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+}
+
+.news-date {
+  flex: 0 0 78px;
+  font-weight: 600;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Entry Cards (Publications, Research, Projects) */
+.entry-list {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.entry {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.entry-thumb {
+  flex: 0 0 225px;
+  width: 225px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.entry-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.entry-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.entry-title {
+  margin: 0 0 4px;
+  font-size: 1.04rem;
+  font-weight: 700;
+  line-height: 1.38;
+  color: var(--text);
+}
+
+.entry-authors {
+  margin: 0 0 3px;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.author-self {
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: #9ca3af;
+}
+
+.entry-venue {
+  margin: 0 0 8px;
+  font-size: 0.91rem;
+  color: var(--muted);
+}
+
+.entry-venue em {
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.badge {
+  display: inline-block;
+  padding: 1px 7px;
+  margin-left: 6px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  border-radius: 4px;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  vertical-align: baseline;
+}
+
+.badge-accent {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.entry-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 7px 0 9px;
+}
+
+.link-btn {
+  display: inline-block;
+  padding: 2px 9px;
+  font-size: 0.81rem;
+  font-weight: 600;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: var(--accent);
+  cursor: pointer;
+  font-family: inherit;
+  line-height: 1.45;
+}
+
+.link-btn:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
+.entry-desc {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.56;
+}
+
+/* BibTeX Drawer */
+.bibtex-box {
+  display: none;
+  margin-top: 10px;
+  position: relative;
+}
+
+.bibtex-box.open {
+  display: block;
+}
+
+.bibtex-box pre {
+  margin: 0;
+  padding: 12px 14px;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: #1e293b;
+  overflow-x: auto;
+}
+
+.copy-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  background: #ffffff;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.copy-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Compact Lists (Education, Additional Work, Service, Skills) */
+.compact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.compact-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.compact-main {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+}
+
+.compact-main strong {
+  color: var(--text);
+}
+
+.compact-sub {
+  margin-top: 2px;
+  font-size: 0.89rem;
+  color: var(--muted);
+}
+
+.compact-date {
+  flex-shrink: 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: 165px 1fr;
+  gap: 8px 16px;
+  font-size: 0.92rem;
+}
+
+.skill-label {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.skill-items {
+  color: var(--text-secondary);
+}
+
+/* Footer */
+footer {
+  margin-top: 52px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+/* Responsive */
+@media (max-width: 680px) {
+  .container {
+    padding: 26px 18px 48px;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    gap: 20px;
+  }
+
+  .profile-photo {
+    flex: none;
+  }
+
+  .entry {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .entry-thumb {
+    flex: none;
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .compact-item {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .news-list li {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .news-date {
+    flex: none;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .skill-items {
+    margin-bottom: 6px;
+  }
+}
+
+@media print {
+  .top-nav, .entry-links, .bibtex-box {
+    display: none !important;
+  }
+  .container {
+    padding: 0;
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect width="480" height="280" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="16" y="14" width="448" height="32" rx="6" fill="#0f4c5c"/>
+  <text x="240" y="35" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff" letter-spacing="0.3">14-DoF Bimanual VLA Post-Training &amp; Deployment</text>
+
+  <!-- Stage 1 -->
+  <rect x="18" y="58" width="136" height="134" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="86" y="78" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">1. π0.5 Stabilization</text>
+  <line x1="30" y1="86" x2="142" y2="86" stroke="#e2e8f0"/>
+  <text x="86" y="105" text-anchor="middle" font-size="10" fill="#334155">LR Decay + Grad Clip</text>
+  <text x="86" y="121" text-anchor="middle" font-size="10" fill="#334155">Larger Batch Training</text>
+  <text x="86" y="137" text-anchor="middle" font-size="10" fill="#334155">Arm Metadata Fix</text>
+  <rect x="28" y="150" width="116" height="30" rx="4" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="86" y="169" text-anchor="middle" font-size="10" font-weight="700" fill="#047857">Error: 0.02 rad</text>
+
+  <!-- Arrow -->
+  <path d="M157 125 L171 125" stroke="#475569" stroke-width="2"/>
+  <polygon points="171,120 179,125 171,130" fill="#475569"/>
+
+  <!-- Stage 2 -->
+  <rect x="181" y="58" width="136" height="134" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="249" y="78" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">2. Control &amp; DAgger</text>
+  <line x1="193" y1="86" x2="305" y2="86" stroke="#e2e8f0"/>
+  <text x="249" y="105" text-anchor="middle" font-size="10" fill="#334155">Per-Arm EMA Chunk</text>
+  <text x="249" y="120" text-anchor="middle" font-size="10" fill="#334155">Smoothing</text>
+  <rect x="191" y="132" width="116" height="48" rx="4" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="249" y="150" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">SpaceMouse</text>
+  <text x="249" y="164" text-anchor="middle" font-size="9.5" fill="#1e40af">Frame-Level HG-DAgger</text>
+
+  <!-- Arrow -->
+  <path d="M320 125 L334 125" stroke="#475569" stroke-width="2"/>
+  <polygon points="334,120 342,125 334,130" fill="#475569"/>
+
+  <!-- Stage 3 -->
+  <rect x="344" y="58" width="118" height="134" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="403" y="78" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">3. RECAP Value</text>
+  <line x1="354" y1="86" x2="452" y2="86" stroke="#e2e8f0"/>
+  <text x="403" y="105" text-anchor="middle" font-size="10" fill="#334155">Frozen DINOv2 +</text>
+  <text x="403" y="120" text-anchor="middle" font-size="10" fill="#334155">Proprioception</text>
+  <text x="403" y="138" text-anchor="middle" font-size="10" fill="#334155">IQL Expectile TD</text>
+  <rect x="354" y="150" width="98" height="30" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="403" y="169" text-anchor="middle" font-size="9.5" font-weight="600" fill="#334155">120-Ep LOO AUC</text>
+
+  <!-- Bottom Metric Bar -->
+  <rect x="18" y="206" width="444" height="58" rx="7" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="150" y="231" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">AgileX Cobot Magic · Deformable Towel Folding</text>
+  <text x="150" y="250" text-anchor="middle" font-size="10.5" fill="#475569">Iterative Post-Training + Deployment Smoothing + Takeovers</text>
+  <rect x="304" y="216" width="146" height="38" rx="6" fill="#0f766e"/>
+  <text x="377" y="240" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">15% → &gt;70%</text>
+</svg>
